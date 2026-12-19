@@ -14,7 +14,9 @@ La elección de plantas responde a clima, luz, agua y suelo.
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2366/actions).
 
